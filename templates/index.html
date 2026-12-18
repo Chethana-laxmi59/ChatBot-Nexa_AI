@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXA AI - Your Smart Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo">N</div>
+                <div>
+                    <h2>NEXA AI</h2>
+                    <p>Your AI Assistant</p>
+                </div>
+            </div>
+
+            <button class="new-chat" onclick="clearChat()">
+                + New Conversation
+            </button>
+
+            <div class="sidebar-info">
+                <p>POWERED BY</p>
+                <h3>Google Gemini</h3>
+                <span>Lightweight AI Experience</span>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">N</div>
+                <div>
+                    <strong>NEXA Assistant</strong>
+                    <small>Online</small>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar">
+                <div>
+                    <h3>AI Assistant</h3>
+                    <span><i></i> Ready to help</span>
+                </div>
+                <div class="top-label">NEXA v1.0</div>
+            </header>
+
+            <section class="chat-area" id="chatArea">
+
+                <div class="welcome" id="welcome">
+                    <div class="welcome-logo">N</div>
+                    <h1>Meet <span>NEXA AI</span></h1>
+                    <p>Your ideas deserve intelligent conversations.<br>
+                    Ask me anything. Let's explore together.</p>
+
+                    <div class="suggestions">
+                        <button onclick="suggest('Explain Artificial Intelligence simply')">
+                            ✨ Explain AI
+                        </button>
+                        <button onclick="suggest('Give me some creative project ideas')">
+                            💡 Project Ideas
+                        </button>
+                        <button onclick="suggest('Teach me Python from basics')">
+                            🐍 Learn Python
+                        </button>
+                        <button onclick="suggest('Give me a fun interesting fact')">
+                            🌍 Fun Facts
+                        </button>
+                    </div>
+                </div>
+
+                <div class="messages" id="messages"></div>
+
+            </section>
+
+            <footer class="input-section">
+                <div class="input-box">
+                    <textarea
+                        id="userInput"
+                        placeholder="Message NEXA AI..."
+                        rows="1"
+                    ></textarea>
+
+                    <button id="sendButton" onclick="sendMessage()">
+                        ➤
+                    </button>
+                </div>
+                <p>Powered by Gemini · NEXA AI can make mistakes.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
